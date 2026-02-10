@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Panel | Portfolio</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="admin-styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Custom Cursor -->
+    <div class="custom-cursor"></div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <span class="logo-icon">◆</span>
+                <span class="logo-text">Portfolio</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="about.html" class="nav-link">About</a></li>
+                <li><a href="projects.html" class="nav-link">Projects</a></li>
+                <li><a href="admin.html" class="nav-link active">Admin Panel</a></li>
+                <li><a href="index.html#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Admin Container -->
+    <div class="admin-container">
+        <aside class="admin-sidebar">
+            <div class="admin-menu">
+                <a href="#" class="admin-menu-item active" data-tab="projects">
+                    <i class="fas fa-cube"></i> Manage Projects
+                </a>
+                <a href="#" class="admin-menu-item" data-tab="add">
+                    <i class="fas fa-plus"></i> Add Project
+                </a>
+                <a href="projects.html" class="admin-menu-item">
+                    <i class="fas fa-arrow-right"></i> View Projects
+                </a>
+            </div>
+        </aside>
+
+        <main class="admin-main">
+            <!-- Tab: Manage Projects -->
+            <section id="projects-tab" class="admin-tab active">
+                <div class="admin-header">
+                    <h1>Manage Projects</h1>
+                    <p>View, edit, and delete your projects</p>
+                </div>
+
+                <div class="admin-content">
+                    <div id="projects-list" class="projects-list">
+                        <!-- Projects will be loaded here -->
+                        <div class="empty-state">
+                            <i class="fas fa-inbox"></i>
+                            <p>No projects yet. <a href="#" class="switch-tab" data-tab="add">Create your first project</a></p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Tab: Add Project -->
+            <section id="add-tab" class="admin-tab">
+                <div class="admin-header">
+                    <h1>Add New Project</h1>
+                    <p>Create a new project to showcase your work</p>
+                </div>
+
+                <div class="admin-content">
+                    <form id="add-project-form" class="admin-form">
+                        <div class="form-group">
+                            <label for="project-title">Project Title*</label>
+                            <input type="text" id="project-title" placeholder="e.g., E-Commerce Platform" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="project-description">Description*</label>
+                            <textarea id="project-description" placeholder="Describe your project in detail..." rows="5" required></textarea>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="project-image">Image URL</label>
+                            <input type="url" id="project-image" placeholder="https://example.com/image.jpg">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="project-gradient">Gradient Background (optional)</label>
+                            <input type="text" id="project-gradient" placeholder="linear-gradient(135deg, #ff6600 0%, #ff9933 100%)">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="project-link">Project Link</label>
+                            <input type="url" id="project-link" placeholder="https://example.com">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="project-category">Category</label>
+                            <select id="project-category">
+                                <option value="web">Web</option>
+                                <option value="mobile">Mobile</option>
+                                <option value="design">Design</option>
+                                <option value="other">Other</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="project-tags">Tags (comma-separated)</label>
+                            <input type="text" id="project-tags" placeholder="React, Node.js, MongoDB">
+                        </div>
+
+                        <button type="submit" class="btn btn-primary btn-large">Add Project</button>
+                    </form>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <!-- Edit Modal -->
+    <div id="edit-modal" class="modal">
+        <div class="modal-content">
+            <span class="modal-close">&times;</span>
+            <h2>Edit Project</h2>
+            <form id="edit-project-form" class="admin-form">
+                <input type="hidden" id="edit-project-id">
+
+                <div class="form-group">
+                    <label for="edit-project-title">Project Title*</label>
+                    <input type="text" id="edit-project-title" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="edit-project-description">Description*</label>
+                    <textarea id="edit-project-description" rows="5" required></textarea>
+                </div>
+
+                <div class="form-group">
+                    <label for="edit-project-image">Image URL</label>
+                    <input type="url" id="edit-project-image">
+                </div>
+
+                <div class="form-group">
+                    <label for="edit-project-gradient">Gradient Background</label>
+                    <input type="text" id="edit-project-gradient">
+                </div>
+
+                <div class="form-group">
+                    <label for="edit-project-link">Project Link</label>
+                    <input type="url" id="edit-project-link">
+                </div>
+
+                <div class="form-group">
+                    <label for="edit-project-category">Category</label>
+                    <select id="edit-project-category">
+                        <option value="web">Web</option>
+                        <option value="mobile">Mobile</option>
+                        <option value="design">Design</option>
+                        <option value="other">Other</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="edit-project-tags">Tags (comma-separated)</label>
+                    <input type="text" id="edit-project-tags">
+                </div>
+
+                <div class="form-actions">
+                    <button type="submit" class="btn btn-primary">Update Project</button>
+                    <button type="button" class="btn btn-secondary modal-close-btn">Cancel</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <p>&copy; 2026 Portfolio. All rights reserved.</p>
+                <div class="social-links">
+                    <a href="#" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                    <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                    <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                    <a href="#" aria-label="CodePen"><i class="fab fa-codepen"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="cursor-animation.js"></script>
+    <script src="admin-panel.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Creative Developer Portfolio</title>
+    <link rel="stylesheet" href="cinematic-styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Preloader -->
+    <div class="preloader">
+        <div class="preloader-content">
+            <svg class="preloader-circle" viewBox="0 0 200 200">
+                <circle cx="100" cy="100" r="90" class="preloader-ring"></circle>
+            </svg>
+            <div class="preloader-text">R</div>
+          
+        </div>
+    </div>
+
+    <!-- Custom Cursor -->
+    <div class="cursor"></div>
+    <div class="cursor-ring"></div>
+    <canvas id="cursor-canvas" class="cursor-canvas"></canvas>
+
+    <!-- Navigation -->
+    <nav class="nav">
+        <div class="nav-progress">
+            <span class="progress-text">START</span>
+            <span class="progress-percentage">00%</span>
+        </div>
+        <ul class="nav-menu">
+            <li><a href="#home" class="nav-link active">Home</a></li>
+            <li><a href="#about" class="nav-link">About</a></li>
+            <li><a href="#work" class="nav-link">Work</a></li>
+            <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+        <div class="nav-logo">
+            <span>Romanasio</span>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <div class="hero-headline">
+                <h1 class="title-primary">
+                    <span class="split-text">Turning</span>
+                    <span class="split-text">Ideas</span>
+                    <span class="split-text">Into</span>
+                    <span class="split-text">Reality</span>
+                    <span class="split-text">Since</span>
+                    <span class="split-text">2019</span>
+                </h1>
+            </div>
+            
+        </div>
+        <div class="hero-scroll-indicator">
+            <div class="mouse-icon">
+                <div class="mouse-wheel"></div>
+            </div>
+            <span>Scroll to explore</span>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="about-container">
+            <div class="about-header">
+                <h2 class="section-title">What I Do</h2>
+                <p class="section-subtitle">Specialized in creating high-impact interactive experiences</p>
+            </div>
+
+            <div class="about-grid">
+                <div class="about-card">
+                    <div class="card-number">01</div>
+                    <h3 class="card-title">Branding</h3>
+                    <p class="card-description">What does an idea needs to become a successful brand? A Structured Brand Guideline </p>
+                </div>
+                <div class="about-card">
+                    <div class="card-number">02</div>
+                    <h3 class="card-title">Interactive Web Design</h3>
+                    <p class="card-description">Custom cursors, scroll triggers, and micro-interactions</p>
+                </div>
+                <div class="about-card">
+                    <div class="card-number">03</div>
+                    <h3 class="card-title">Performance</h3>
+                    <p class="card-description">Optimized hosting to ensure fast loading and smooth interactions</p>
+                </div>
+                <div class="about-card">
+                    <div class="card-number">04</div>
+                    <h3 class="card-title">AI Automation</h3>
+                    <p class="card-description">Helping your business automate repetitive tasks with AI-powered solutions. Cruise control for your workflow.</p>
+                </div>
+            
+            </div>
+        </div>
+    </section>
+
+    <!-- Work Section -->
+    <section id="work" class="work">
+        <div class="work-container">
+            <div class="work-header">
+                <h2 class="section-title">Featured Work</h2>
+                <p class="section-subtitle">High-impact projects with enterprise clients</p>
+            </div>
+
+            <div class="work-grid">
+                <div class="work-card">
+                    <!-- <div class="work-image">
+                        <div class="placeholder-image" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);"></div>
+                    </div> -->
+                    <div class="work-content">
+                        <h3 class="work-title">Africa Direct</h3>
+                        <p class="work-description">Interactive brand platform with scroll-based animations</p>
+                        <div class="work-tags">
+                            <span class="tag">GSAP</span>
+                            <span class="tag">Animation</span>
+                            <span class="tag">UX</span>
+                        </div>
+                        <a href="#" class="work-link">View Case Study <span class="arrow">→</span></a>
+                    </div>
+                </div>
+
+                <div class="work-card">
+                    <div class="work-image">
+                        <div class="placeholder-image" style="background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);"></div>
+                    </div>
+                    <div class="work-content">
+                        <h3 class="work-title">Harmilap Boutique</h3>
+                        <p class="work-description">Cinematic interface with morphing cursor interactions</p>
+                        <div class="work-tags">
+                            <span class="tag">Motion</span>
+                            <span class="tag">UI</span>
+                            <span class="tag">Interaction</span>
+                        </div>
+                        <a href="#" class="work-link">View Case Study <span class="arrow">→</span></a>
+                    </div>
+                </div>
+
+                <div class="work-card">
+                    <div class="work-image">
+                        <div class="placeholder-image" style="background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);"></div>
+                    </div>
+                    <div class="work-content">
+                        <h3 class="work-title">Go Khana</h3>
+                        <p class="work-description">Enterprise dashboard with advanced scroll effects</p>
+                        <div class="work-tags">
+                            <span class="tag">Dashboard</span>
+                            <span class="tag">Performance</span>
+                            <span class="tag">Frontend</span>
+                        </div>
+                        <a href="#" class="work-link">View Case Study <span class="arrow">→</span></a>
+                    </div>
+                </div>
+
+                <div class="work-card">
+                    <div class="work-image">
+                        <div class="placeholder-image" style="background: linear-gradient(135deg, #fa709a 0%, #fee140 100%);"></div>
+                    </div>
+                    <div class="work-content">
+                        <h3 class="work-title">F</h3>
+                        <p class="work-description">Marketing site with custom scroll animations</p>
+                        <div class="work-tags">
+                            <span class="tag">Campaign</span>
+                            <span class="tag">Marketing</span>
+                            <span class="tag">Creative</span>
+                        </div>
+                        <a href="#" class="work-link">View Case Study <span class="arrow">→</span></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Timeline Section -->
+    <section id="skills" class="skills">
+        <div class="skills-container">
+            <div class="skills-header">
+                <h2 class="section-title">Experience</h2>
+                <p class="section-subtitle">A decade of progressive growth in creative development</p>
+            </div>
+
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-date">2024</div>
+                    <div class="timeline-content">
+                        <h3>Lead Motion Engineer</h3>
+                        <p>Architected animation systems and mentored team on GSAP/ScrollTrigger</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-date">2022</div>
+                    <div class="timeline-content">
+                        <h3>Senior Creative Developer</h3>
+                        <p>Directed major client projects with emphasis on micro-interactions</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-date">2020</div>
+                    <div class="timeline-content">
+                        <h3>Creative Developer</h3>
+                        <p>Shipped 15+ interactive experiences with advanced scroll effects</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-date">2018</div>
+                    <div class="timeline-content">
+                        <h3>Junior Developer</h3>
+                        <p>Built foundation in animation, performance optimization</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-date">2015</div>
+                    <div class="timeline-content">
+                        <h3>Foundational Learning</h3>
+                        <p>Mastered HTML, CSS, JavaScript, and animation fundamentals</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="testimonials">
+        <div class="testimonials-container">
+            <div class="testimonials-header">
+                <h2 class="section-title">What They Say</h2>
+                <p class="section-subtitle">Feedback from clients and collaborators</p>
+            </div>
+
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <div class="testimonial-quote">"Outstanding execution on motion design. The attention to easing curves and timing was impeccable."</div>
+                    <div class="testimonial-author">
+                        <div class="author-avatar"></div>
+                        <div class="author-info">
+                            <h4>Creative Director</h4>
+                            <p>Design Agency</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card">
+                    <div class="testimonial-quote">"Transformed our site with custom cursor interactions. Performance stayed pristine throughout."</div>
+                    <div class="testimonial-author">
+                        <div class="author-avatar"></div>
+                        <div class="author-info">
+                            <h4>Product Manager</h4>
+                            <p>Tech Startup</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card">
+                    <div class="testimonial-quote">"The scroll-based animations elevated our brand narrative. Users loved the interactive experience."</div>
+                    <div class="testimonial-author">
+                        <div class="author-avatar"></div>
+                        <div class="author-info">
+                            <h4>Marketing Lead</h4>
+                            <p>Fortune 500</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="contact-container">
+            <div class="contact-header">
+                <h2 class="section-title">Let's Create Something</h2>
+                <p class="section-subtitle">Ready to build cinematic experiences?</p>
+            </div>
+
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="info-block">
+                        <h4>Email</h4>
+                        <a href="mailto:hello@example.com" class="info-link">hello@example.com</a>
+                    </div>
+                    <div class="info-block">
+                        <h4>Phone</h4>
+                        <a href="tel:+1234567890" class="info-link">+1 (234) 567-890</a>
+                    </div>
+                </div>
+
+                <div class="contact-social">
+                    <h4>Connect</h4>
+                    <div class="social-links">
+                        <a href="#" class="social-link" title="GitHub">GH</a>
+                        <a href="#" class="social-link" title="LinkedIn">LI</a>
+                        <a href="#" class="social-link" title="Dribbble">DR</a>
+                        <a href="#" class="social-link" title="Twitter">TW</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <p>&copy; 2024 Creative Developer. All rights reserved. • <a href="#">Privacy</a> • <a href="#">Terms</a></p>
+            <div class="footer-nav">
+                <a href="#home">Top</a>
+                <a href="#about">About</a>
+                <a href="#work">Work</a>
+                <a href="#contact">Contact</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <script src="cinematic-animations-refined.js"></script>
+</body>
+</html>
